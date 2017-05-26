@@ -5,4 +5,4 @@
 - [[2.0-back-de-Banquero]]
 - [[3.0-back-de-Agencia]]
 
-![Ruleta de Animalitos Wiki Back](http://back.ruletadeanimalitos.com/assets/img/index.png)
+![Ruleta de Animalitos Wiki Back](http://back.ruletadeanimalitos.com/assets/img/documentation/index1.png)
