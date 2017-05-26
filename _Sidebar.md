@@ -1,6 +1,8 @@
 
 ### Back Reference
 
-- [[1.0-back_de_cliente]]
+- [[1.0-back-de-Cliente]]
+- [[2.0-back-de-Banquero]]
+- [[3.0-back-de-Agencia]]
 
 ![Ruleta de Animalitos Wiki Back](http://back.ruletadeanimalitos.com/assets/img/index.png)
